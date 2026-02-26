@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Chúc Mừng Năm Mới 2026</title>
+
+<style>
+    body {
+        text-align: center;
+        font-family: Arial, sans-serif;
+
+        /* ====== THAY LINK ẢNH NỀN Ở ĐÂY ====== */
+        background-image: url("anhnen.webp");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+    }
+
+    h1 {
+        color: yellow;
+        font-size: 45px;
+        margin-top: 30px;
+        text-shadow: 2px 2px 8px red;
+    }
+
+    h2 {
+        color: white;
+        text-shadow: 2px 2px 5px black;
+    }
+
+    .info {
+        font-size: 22px;
+        color: white;
+        text-shadow: 1px 1px 5px black;
+    }
+
+    /* ===== SLIDER 5 ẢNH ===== */
+    .slider {
+        width: 90%;
+        margin: 30px auto;
+        overflow: hidden;
+    }
+
+    .slide-track {
+        display: flex;
+        width: calc(250px * 10);
+        animation: scroll 20s linear infinite;
+    }
+
+    .slide-track img {
+        width: 250px;
+        height: 180px;
+        margin: 10px;
+        border-radius: 15px;
+        box-shadow: 0 0 15px pink;
+    }
+
+    @keyframes scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+    }
+
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Chúc Mừng Năm Mới Bính Ngọ 2026 🎉</h1>
+
+<h2>Trường THPT Số 1 Nguyễn Huệ</h2>
+
+<div class="info">
+    <p>Họ và tên: Huỳnh Văn Long Nhật</p>
+    <p>Lớp: 12A2</p>
+</div>
+
+<h2>🌸 Sắc Xuân 2026 🌸</h2>
+
+<div class="slider">
+    <div class="slide-track">
+
+        <!-- ===== THAY 5 LINK ẢNH Ở ĐÂY ===== -->
+        <img src="anh1.jpeg">
+        <img src="anh2.png">
+        <img src="anh3.jpg">
+        <img src="anh4.jpg">
+        <img src="anh5.jpg">
+
+        <!-- Lặp lại 5 ảnh để chạy mượt -->
+        <img src="anh1.jpeg">
+        <img src="anh2.png">
+        <img src="anh3.jpg">
+        <img src="anh4.jpg">
+        <img src="anh5.jpg">
+
+    </div>
+</div>
+
+<!-- ===== NHẠC TỰ ĐỘNG PHÁT, KHÔNG HIỆN THANH ===== -->
+<audio autoplay loop>
+    <source src="tetbinhan.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
